@@ -1,0 +1,11 @@
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/bin/Debug/net9.0/Katas.deps.json
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/bin/Debug/net9.0/Katas.dll
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/bin/Debug/net9.0/Katas.pdb
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/Katas.GeneratedMSBuildEditorConfig.editorconfig
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/Katas.AssemblyInfoInputs.cache
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/Katas.AssemblyInfo.cs
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/Katas.csproj.CoreCompileInputs.cache
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/Katas.dll
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/refint/Katas.dll
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/Katas.pdb
+/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/Debug/net9.0/ref/Katas.dll

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Katas", "Katas\Katas.csproj", "{5BC30D89-86D2-446E-9232-3F3A797DC9A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Katas.Tests", "Katas.Tests\Katas.Tests.csproj", "{A8D1E4DE-7CBC-4CA9-9541-F10F48550DEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BC30D89-86D2-446E-9232-3F3A797DC9A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BC30D89-86D2-446E-9232-3F3A797DC9A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BC30D89-86D2-446E-9232-3F3A797DC9A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BC30D89-86D2-446E-9232-3F3A797DC9A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8D1E4DE-7CBC-4CA9-9541-F10F48550DEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8D1E4DE-7CBC-4CA9-9541-F10F48550DEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8D1E4DE-7CBC-4CA9-9541-F10F48550DEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8D1E4DE-7CBC-4CA9-9541-F10F48550DEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
