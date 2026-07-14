@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas.Tests/Katas.Tests.csproj": {}
+    "/home/raphael/Documents/projects/csharp/csharp-katas/Katas.Tests/Katas.Tests.csproj": {}
   },
   "projects": {
-    "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas.Tests/Katas.Tests.csproj": {
+    "/home/raphael/Documents/projects/csharp/csharp-katas/Katas.Tests/Katas.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas.Tests/Katas.Tests.csproj",
+        "projectUniqueName": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas.Tests/Katas.Tests.csproj",
         "projectName": "Katas.Tests",
-        "projectPath": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas.Tests/Katas.Tests.csproj",
+        "projectPath": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas.Tests/Katas.Tests.csproj",
         "packagesPath": "/home/raphael/.nuget/packages/",
-        "outputPath": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas.Tests/obj/",
+        "outputPath": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas.Tests/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/raphael/.nuget/NuGet/NuGet.Config"
@@ -26,8 +26,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/Katas.csproj": {
-                "projectPath": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/Katas.csproj"
+              "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/Katas.csproj": {
+                "projectPath": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/Katas.csproj"
               }
             }
           }
@@ -91,14 +91,14 @@
         }
       }
     },
-    "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/Katas.csproj": {
+    "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/Katas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/Katas.csproj",
+        "projectUniqueName": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/Katas.csproj",
         "projectName": "Katas",
-        "projectPath": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/Katas.csproj",
+        "projectPath": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/Katas.csproj",
         "packagesPath": "/home/raphael/.nuget/packages/",
-        "outputPath": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/",
+        "outputPath": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/raphael/.nuget/NuGet/NuGet.Config"

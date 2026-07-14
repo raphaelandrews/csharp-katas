@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/Katas.csproj",
+      "projectUniqueName": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/Katas.csproj",
       "projectName": "Katas",
-      "projectPath": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/Katas.csproj",
+      "projectPath": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/Katas.csproj",
       "packagesPath": "/home/raphael/.nuget/packages/",
-      "outputPath": "/home/raphael/Documents/projects/csharp/fase-1/csharp-katas/Katas/obj/",
+      "outputPath": "/home/raphael/Documents/projects/csharp/csharp-katas/Katas/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/raphael/.nuget/NuGet/NuGet.Config"

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Katas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+932fb0bff698074454469b8eaa9938c56003ebea")]
 [assembly: System.Reflection.AssemblyProductAttribute("Katas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Katas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
